@@ -5,7 +5,7 @@ We are a game design team aiming to make a pixel game that has an interesting st
 There are a few pages that you can navigate to in the sidebar to understand the current development process of the game.
 
 If you have any questions about the game, feel free to shoot any of us a question:
-Programmer (Zian Fang): zfang66@wisc.edu
-Designer (Elizabeth): zyan227@wisc.edu
-Artist (JuYoung): park524@wisc.edu
-Producer (Gan): zgan9@wisc.edu
+<br/>Programmer (Zian Fang): zfang66@wisc.edu
+<br/>Designer (Elizabeth): zyan227@wisc.edu
+<br/>Artist (JuYoung): park524@wisc.edu
+<br/>Producer (Gan): zgan9@wisc.edu
